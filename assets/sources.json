@@ -1,0 +1,52 @@
+[
+  {
+    "file": "lamb-twitch-banner.png",
+    "source_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0d771635-9777-4b6e-83d5-ca3a76be733f-profile_banner-480.png",
+    "content_type": "image/png"
+  },
+  {
+    "file": "lamb-twitch-avatar.png",
+    "source_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3c6ffe4a-ab47-4dca-8e10-a6d275eab8d9-profile_image-70x70.png",
+    "content_type": "image/png"
+  },
+  {
+    "file": "white-goat.avif",
+    "source_url": "https://images.unsplash.com/photo-1777454415926-f17466f96b1c?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "content_type": "image/avif"
+  },
+  {
+    "file": "pasture-goat.avif",
+    "source_url": "https://images.unsplash.com/photo-1559202829-0fcd233c86c3?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "content_type": "image/avif"
+  },
+  {
+    "file": "alpine-goat.avif",
+    "source_url": "https://images.unsplash.com/photo-1662559036666-c97a68d1876a?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "content_type": "image/avif"
+  },
+  {
+    "file": "longhorn-goat.avif",
+    "source_url": "https://images.unsplash.com/photo-1635137623512-abe2982f77c9?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "content_type": "image/avif"
+  },
+  {
+    "file": "dark-sheep.avif",
+    "source_url": "https://images.unsplash.com/photo-1762357125972-62a8a5154ff2?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "content_type": "image/avif"
+  },
+  {
+    "file": "field-sheep.avif",
+    "source_url": "https://images.unsplash.com/photo-1724889675304-4eb73c1c496e?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "content_type": "image/avif"
+  },
+  {
+    "file": "little-lamb.avif",
+    "source_url": "https://images.unsplash.com/photo-1623068148080-cb58724ac8ef?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "content_type": "image/avif"
+  },
+  {
+    "file": "black-ram.avif",
+    "source_url": "https://images.unsplash.com/photo-1755347263440-dd726b8ea3c9?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "content_type": "image/avif"
+  }
+]

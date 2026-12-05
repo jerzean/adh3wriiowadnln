@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="HornHub.vip — horns out, wool on. A very serious collection of goats, lambs, and exceptionally good horns. A wholesome fan-made parody for ThatDamnLamb.">
+  <title>HornHub.vip | Horns out. Wool on.</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body class="photos-blurred age-pending">
+  <section class="age-gate" id="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-title" aria-describedby="age-description">
+    <div class="age-card">
+      <div class="logo" aria-label="HornHub.vip">Horn<span>Hub</span><small>.vip</small></div>
+      <div class="age-badge" aria-hidden="true">18+</div>
+      <div class="eyebrow orange">OFFICIAL HORN INSPECTION</div>
+      <h1 id="age-title" tabindex="-1">Are ewe <span>18 or older?</span></h1>
+      <p class="age-catchline">You must be this old to get fleeced.</p>
+      <p id="age-description">Dangerously impressive horns ahead. Choose Yes for the full view, or No to browse with every photo behind a woolly blur.</p>
+      <div class="age-actions"><button class="primary" id="age-yes">Yes, I’m 18+ — show the horns</button><button class="secondary" id="age-no">No — keep it woolly</button></div>
+      <small>It’s literally just sheep and goats. You can change your choice in the footer.</small>
+    </div>
+  </section>
+  <div id="site-content" inert>
+  <a class="skip" href="#main">Skip to the good horns</a>
+  <div class="utility"><div class="utility-inner"><span>The internet’s finest horn appreciation society.</span><span>100% pasture-raised content <span class="orange">✦</span></span></div></div>
+  <header class="header">
+    <div class="header-main">
+      <a class="logo" href="#" aria-label="HornHub.vip home">Horn<span>Hub</span><small>.vip</small></a>
+      <form class="search" id="search-form" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="search" aria-label="Search horns, goats, or creators" placeholder="Search horns, goats, or questionable life choices…" autocomplete="off"><kbd>/</kbd></form>
+      <button class="vip-button" data-vip><span aria-hidden="true">♛</span> Get VIP</button>
+    </div>
+    <nav class="nav" aria-label="Main navigation"><div class="nav-inner"><button class="nav-link active" data-view="all">Discover</button><button class="nav-link" data-view="dark">The Dark Flock</button><button class="nav-link" data-view="creators">Creators</button><button class="nav-link saved-nav" data-view="saved">My collection <span id="saved-count">0</span></button><span class="nav-note">All horns. All the time.</span></div></nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><div class="eyebrow"><span class="tiny-horn">♈</span> WELCOME TO THE DARK FLOCK</div><h1 id="hero-title">Horns out.<br><span>Wool on.</span></h1><p>Sinister looks. Immaculate curls.<br>Entirely innocent intentions. Probably.</p><div class="hero-actions"><button class="primary" id="explore">Explore the horns</button><button class="secondary" id="meet-lamb">Meet the head lamb <span aria-hidden="true">♈</span></button></div><div class="hero-caption"><span class="mini-avatars"><img src="assets/white-goat.jpg" alt=""><img src="assets/little-lamb.jpg" alt=""><img src="assets/field-sheep.jpg" alt=""></span>For people with <strong>exceptional taste in horns.</strong></div></div>
+      <div class="hero-visual"><img class="hero-photo" src="assets/black-ram.jpg" alt="A dark ram showing off its magnificent curled horns" fetchpriority="high"><span class="image-stamp">UNCENSORED CURLS</span><div class="feature-tag"><span class="feature-icon">♈</span><div><span class="eyebrow">TODAY’S FEATURED ENERGY</span><strong>The dark lamb aesthetic.</strong><span>Maximum horns. Minimum explanation.</span></div><span class="feature-star" aria-hidden="true">✦</span></div><span class="photo-note">An actual ram. A very good one.</span></div>
+    </section>
+
+    <section class="browse" id="browse" aria-labelledby="browse-title">
+      <div class="section-heading"><div><div class="eyebrow orange">THE GOOD STUFF</div><h2 id="browse-title">Recommended for ewe</h2></div><label class="sort">Sort by <select id="sort" aria-label="Sort profiles"><option value="featured">Featured</option><option value="name">Name A–Z</option><option value="horns">Horn rating</option></select><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></label></div>
+      <div class="filters" aria-label="Filter profiles"><button class="filter selected" data-filter="all" aria-pressed="true">All horns</button><button class="filter" data-filter="dark" aria-pressed="false">Dark flock</button><button class="filter" data-filter="curls" aria-pressed="false">Serious curls</button><button class="filter" data-filter="goats" aria-pressed="false">Mountain royalty</button><button class="filter" data-filter="wool" aria-pressed="false">Wool enthusiasts</button><span class="results-count" id="results-count"></span></div>
+      <div class="grid" id="profile-grid"></div>
+      <div class="empty" id="empty" hidden><span aria-hidden="true">♈</span><h3>No horns in this pasture.</h3><p id="empty-message">Try a different search or category.</p><button class="secondary" id="reset">Show the whole flock</button></div>
+    </section>
+
+    <section class="lamb-feature" id="head-lamb" aria-labelledby="lamb-title">
+      <div class="lamb-art"><img src="assets/lamb-twitch-banner.png" alt="ThatDamnLamb’s purple-haired, ram-horned VTuber character from her Twitch channel banner" loading="lazy"><span>THE HEAD LAMB HERSELF</span></div>
+      <div class="lamb-feature-copy"><div class="lamb-identity"><img class="lamb-avatar" src="assets/lamb-twitch-avatar.png" alt="ThatDamnLamb’s Twitch avatar" loading="lazy"><div><span class="eyebrow">OUR GUEST OF HONOR</span><h2 id="lamb-title">ThatDamnLamb<span class="verified" aria-label="Guest of honor">✦</span></h2></div></div><p>A dark lamb. An entire website about horns.<br>Some things were simply meant to happen.</p><span class="fan-note">An unofficial, deeply unserious tribute.</span></div>
+      <a class="twitch-button" href="https://www.twitch.tv/thatdamnlamb" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h17v12l-5 5h-4l-3 3v-3H5V3Zm3 2v12h4v3l3-3h3l2-2V5H8Zm4 3v5m4-5v5"/></svg>Find her on Twitch</a>
+    </section>
+
+    <section class="vip-banner"><div><div class="eyebrow">A LITTLE MORE EXCLUSIVE. A LOT MORE WOOL.</div><h2>Ready to get <em>fleeced?</em></h2><p>Unlock our most closely guarded horn collection.</p></div><button class="primary" data-vip><span aria-hidden="true">♛</span> Unlock HornHub VIP</button><span class="banner-horn" aria-hidden="true">♈</span></section>
+  </main>
+  <footer><div class="footer-top"><a class="logo" href="#">Horn<span>Hub</span><small>.vip</small></a><p>Come for the horns. Stay for the flock.</p><button class="text-button" id="about">What is this place?</button></div><div class="footer-bottom"><p>Fan-made parody for ThatDamnLamb. No affiliation with adult websites or Twitch.<br>Only goats, sheep, and harmless horn appreciation. No payments or accounts.</p><button class="text-button" id="credits">Photo &amp; artwork credits</button></div></footer>
+
+  <dialog id="profile-dialog" class="profile-dialog" aria-labelledby="profile-title"><button class="close" data-close aria-label="Close profile">×</button><div id="profile-content"></div></dialog>
+  <dialog id="vip-dialog" class="vip-dialog" aria-labelledby="vip-title"><button class="close" data-close aria-label="Close VIP reveal">×</button><div class="vip-crown" aria-hidden="true">♛</div><div class="eyebrow orange">WELCOME TO THE INNER CIRCLE</div><h2 id="vip-title">You’ve been fleeced.</h2><p>It’s literally just goats.</p><img src="assets/little-lamb.jpg" alt="A little dark lamb jumping joyfully in a sunny pasture" loading="lazy"><p class="vip-sub">Your VIP membership costs absolutely nothing.<br>Your dignity? We can’t make any promises.</p><button class="primary" id="accept-vip">I accept my fate</button><small>No checkout. No subscription. Just bleats.</small></dialog>
+  <dialog id="info-dialog" class="info-dialog" aria-labelledby="info-title"><button class="close" data-close aria-label="Close information">×</button><h2 id="info-title"></h2><div id="info-content"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="visibility-control"><button class="text-button" id="change-age-choice">Horn visibility: blurred · change choice</button></div>
+  </div>
+</body>
+</html>
